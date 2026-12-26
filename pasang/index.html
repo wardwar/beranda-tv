@@ -8,7 +8,7 @@
 <div class="pucuk"><header class="atas"><a class="merek" href="../"><img src="../ikon.svg" alt="" width="40" height="40">Beranda TV</a><nav aria-label="Menu"><a href="../#tema">Tema</a><a href="../pasang/">Cara pasang</a></nav></header>
 <div class="lajur"><h1>Memasang Beranda TV dari HP</h1><p>Sekitar 10 sampai 20 menit, tanpa komputer dan tanpa kabel. Aplikasi HP memandu satu tindakan per layar. Halaman ini untuk Anda yang ingin tahu dulu sebelum mulai.</p></div></div>
 <main class="lajur">
-<h2>Apakah TV saya cocok?</h2>
+<h2 id="cocok">Apakah TV saya cocok?</h2>
 <p>Buka Setelan di TV, pilih Preferensi Perangkat (atau Sistem), lalu Tentang. Lihat baris "Versi Android".</p>
 <table><thead><tr><th scope="col">Yang tertulis di TV</th><th scope="col">Artinya</th></tr></thead><tbody>
 <tr><td>Android 9 sampai 11</td><td>Didukung.</td></tr>
@@ -16,15 +16,19 @@
 <tr><td>Android 8 atau lebih lama</td><td>Belum bisa.</td></tr>
 <tr><td>Tizen, webOS, atau sistem lain</td><td>Bukan Android TV, jadi belum bisa.</td></tr></tbody></table>
 <p>Tidak yakin? Aplikasi HP memeriksa TV Anda dulu, sekitar 1 menit. Kalau tidak cocok, tidak ada yang diubah.</p>
+<h2>Coba dulu tanpa mode debugging</h2>
+<p>Begitu HP tersambung ke TV, HP Anda langsung jadi remote dan TV Anda diperiksa. Anda bisa berhenti di situ dan memakainya sebagai remote saja. Mode debugging baru diperlukan kalau Anda lanjut memasang layar depannya.</p>
 <h2>Langkahnya</h2>
 <ol><li><b>Sambungkan HP dan TV ke WiFi yang sama.</b> <a href="https://play.google.com/store/apps/details?id=com.appbywildan.berandatv">Unduh Beranda TV</a> di HP Android Anda, lalu buka.</li>
 <li><b>Di TV, buka Setelan, Preferensi Perangkat, Tentang.</b> Di sebagian TV namanya Sistem.</li>
-<li><b>Turun ke baris paling bawah, tekan OK 7 kali.</b> Namanya "Build" atau "Versi OS Android TV". TV akan menulis bahwa Anda developer.</li>
+<li><b>Turun ke baris paling bawah, tekan OK 7 kali.</b> Namanya "Build" atau "Versi OS Android TV". TV akan menulis bahwa Anda developer.<div class="menu" aria-hidden="true"><b>Tentang</b><span>Versi Android</span><span>Versi kernel</span><span class="pilih">Build <i>OK 7 kali</i></span></div></li>
 <li><b>Kembali satu kali, pilih Opsi developer, nyalakan Debugging USB.</b> Walau namanya USB, Anda tidak perlu kabel.</li>
-<li><b>TV bertanya "Izinkan debugging?"</b> Pilih Izinkan untuk HP Anda sendiri.</li>
+<li><b>TV bertanya "Izinkan debugging?"</b> Pilih Izinkan untuk HP Anda sendiri.<div class="menu" aria-hidden="true"><b>Izinkan debugging USB?</b><span>Selalu izinkan <i>jangan dicentang</i></span><span class="pilih">Izinkan</span></div></li>
 <li><b>HP melanjutkan sendiri.</b> Beranda TV dipasang, lalu Anda memilih tema dan aplikasi yang dibatasi.</li></ol>
+<p class="kecil">Gambar menu di atas hanya gambaran. Tampilan dan nama menunya bisa sedikit berbeda di TV Anda.</p>
 <h2>Kenapa perlu mode debugging?</h2>
-<p>Android TV tidak mengizinkan aplikasi biasa menggantikan layar depan bawaan dan menutup aplikasi lain begitu saja. Mode debugging adalah jalur resmi Android untuk memberi izin itu, dan Anda sendiri yang menyalakannya.</p>
+<p>Bayangkan membukakan pintu untuk tukang. Anda yang membuka, HP Anda masuk memasang Beranda TV, lalu pintunya dikunci lagi.</p>
+<p>Di banyak Android TV, layar depan bawaan selalu didahulukan, dan izin untuk menghitung serta menghentikan waktu nonton sulit diberikan lewat menu biasa. Mode debugging adalah fitur bawaan Android yang bisa melakukannya, dan Anda sendiri yang menyalakannya. Aplikasi layar depan lain untuk Android TV umumnya juga memerlukan ini, atau izin aksesibilitas.</p>
 <h2>Apa risikonya?</h2>
 <p>Selama mode ini menyala, perangkat lain di WiFi yang sama bisa meminta sambungan ke TV. TV selalu bertanya dulu, jadi tolak kalau bukan dari HP Anda. Setelah pemasangan selesai, mode ini dimatikan lagi. Kalau mode ini sudah menyala sebelum Anda mulai, kami tidak mematikannya.</p>
 <h2>Kalau tersangkut</h2>
